@@ -1,6 +1,6 @@
 ここではWugtodonやMastodonについて説明します。
 ### Wugtodonとは？
-WugtodonはWake Up, Girls！が好きな人のためのMastodonインスタンスです。
+Wugtodon（[wug.fun](https://wug.fun)）はWake Up, Girls！が好きな人のためのMastodonインスタンスです。
 ### そもそもMastodonって？
 Twitterのような短文投稿型のSNSです。TwitterはTwitter社が1社で運営していますが、Mastodonは、それぞれの管理人がそれぞれのテーマ（アニメ、ゲーム、地域など）でインスタンスを運営しています。
 ### インスタンス？
