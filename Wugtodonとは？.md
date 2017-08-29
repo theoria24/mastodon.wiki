@@ -1,4 +1,3 @@
-# Wugtodonとは？
 ここではWugtodonやMastodonについて説明します。
 ### Wugtodonとは？
 WugtodonはWake Up, Girls！が好きな人のためのMastodonインスタンスです。
